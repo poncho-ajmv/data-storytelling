@@ -1,8 +1,10 @@
 # Data Storytelling
 
+*[Leer en español](README.es.md)*
+
 **A practical, evidence-based guide to finding meaningful insights and communicating data clearly.**
 
-This repository contains two complete language editions of the same version 2.0 skill. Choose the language you want to work in and install that edition on its own. The README and repository overview are primarily in English; a Spanish quick start is included below.
+This repository contains two complete language editions of the same version 2.0 skill. Choose the language you want to work in and install that edition on its own.
 
 ## Choose an edition
 
@@ -85,16 +87,3 @@ No reuse license is declared in this repository. Agree on licensing terms before
 - [Claude Code skills](https://code.claude.com/docs/en/skills)
 - [OpenCode skills](https://opencode.ai/docs/skills/)
 - [GitHub README guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
-
----
-
-## Inicio rápido en español
-
-Este repositorio reúne dos ediciones completas de la skill 2.0: `skills/data-storytelling/` en inglés y `skills/storytelling-con-datos/` en español. Elige una y conserva su carpeta `references/` junto a `SKILL.md`.
-
-- Para **Codex u OpenCode**, copia la carpeta elegida a `.agents/skills/` en tu proyecto.
-- Para **Claude Code**, cópiala a `.claude/skills/`.
-- Para uso personal, usa la carpeta de skills global de tu agente. OpenCode también reconoce `.agents/skills/` y `.claude/skills/`.
-- Invocación en español: `$storytelling-con-datos` en Codex, `/storytelling-con-datos` en Claude Code y `@storytelling-con-datos` en OpenCode.
-
-Las instrucciones completas de instalación están arriba. Cada edición conserva sus propias referencias y trazabilidad bibliográfica.
